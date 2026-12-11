@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Contact — PATA Pittsburgh Area Telugu Association</title>
+    <meta name="description" content="Contact the Pittsburgh Area Telugu Association (PATA) by email, Facebook, or Instagram." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #fffdf8;
+        --bg-alt: #fdf6e3;
+        --surface: #ffffff;
+        --ink: #2b1216;
+        --ink-soft: #5d4a38;
+        --line: #e8dcc0;
+        --maroon: #5a0e1e;
+        --maroon-deep: #3d0913;
+        --maroon-poster: #5a0e1e;
+        --saffron: #c9a227;
+        --gold: #c9a227;
+        --gold-bright: #d4af37;
+        --gold-soft: #f7eec6;
+        --cream: #fff8e6;
+        --teal: #14524a;
+        --shadow: 0 10px 30px rgba(90, 14, 30, 0.14);
+        --header-bg: rgba(255, 253, 248, 0.97);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          color-scheme: dark;
+          --bg: #1a0a0e;
+          --bg-alt: #241016;
+          --surface: #2a1218;
+          --ink: #fdf3e3;
+          --ink-soft: #e6d5b8;
+          --line: #4a2a1e;
+          --maroon: #c9a227;
+          --maroon-deep: #5a0e1e;
+          --maroon-poster: #5a0e1e;
+          --saffron: #c9a227;
+          --gold: #c9a227;
+          --gold-bright: #e6c84a;
+          --gold-soft: #3a2c12;
+          --cream: #fff8e6;
+          --teal: #5dbfa9;
+          --shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+          --header-bg: rgba(26, 10, 14, 0.97);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        * { transition: none !important; animation: none !important; }
+      }
+      body {
+        margin: 0;
+        font-family: "Source Sans 3", system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.6;
+        font-size: 1.05rem;
+      }
+      .te { font-family: "Noto Sans Telugu", "Source Sans 3", sans-serif; }
+      h1, h2, h3 { font-family: "Cormorant Garamond", Georgia, serif; line-height: 1.12; margin: 0; }
+      img { max-width: 100%; display: block; }
+      a { color: var(--maroon); }
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+      .wrap { max-width: 72rem; margin: 0 auto; padding: 0 1.25rem; }
+
+      /* ---------- top utility bar (mirrors the reference site) ---------- */
+      .topbar {
+        background: var(--maroon-poster);
+        color: #fdf3e3;
+        font-size: 0.92rem;
+        border-bottom: 2px solid var(--gold);
+      }
+      @media (prefers-color-scheme: dark) { .topbar { background: var(--maroon-poster); } }
+      .topbar .wrap { display: flex; align-items: center; gap: 1rem; min-height: 2.75rem; flex-wrap: wrap; padding-top: 0.3rem; padding-bottom: 0.3rem; }
+      .topbar .spacer { flex: 1; }
+      .topbar a { color: #fdf3e3; text-decoration: none; display: inline-flex; align-items: center; min-height: 2.25rem; padding: 0 0.4rem; }
+      .topbar a:hover { text-decoration: underline; }
+      .btn-donate {
+        background: var(--gold); color: #5a0e1e !important; font-weight: 800;
+        padding: 0.35rem 1.1rem !important; border-radius: 0.3rem; text-decoration: none !important;
+        border: 1px solid var(--gold);
+      }
+      .btn-donate:hover { filter: brightness(1.08); }
+      @media (max-width: 40rem) {
+        .topbar .wrap { flex-wrap: wrap; gap: 0.3rem 0.6rem; font-size: 0.85rem; justify-content: center; }
+        .topbar .te-name { display: none; }
+        .topbar .spacer { display: none; }
+        .topbar a { padding: 0 0.2rem; white-space: nowrap; }
+        .btn-donate { padding: 0.3rem 0.8rem !important; }
+      }
+
+      /* ---------- header / nav ---------- */
+      header.site {
+        position: sticky; top: 0; z-index: 50;
+        background: var(--header-bg);
+        backdrop-filter: blur(6px);
+        border-bottom: 2px solid var(--gold);
+      }
+      .nav-row { display: flex; align-items: center; gap: 1.25rem; min-height: 4.5rem; }
+      .brand { display: flex; align-items: center; gap: 0.8rem; text-decoration: none; color: var(--ink); }
+      .brand-mark {
+        width: 3.4rem; height: 3.4rem; flex: none; border-radius: 50%;
+        object-fit: cover; background: #fff;
+        border: 1px solid var(--line);
+        box-shadow: 0 1px 6px rgba(43, 26, 16, 0.14);
+      }
+      .brand-name { font-family: "Cormorant Garamond", serif; font-weight: 700; font-size: 1.45rem; line-height: 1.05; }
+      .brand-sub { font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft); }
+      nav.main { margin-left: auto; }
+      nav.main ul { list-style: none; display: flex; gap: 0.25rem; margin: 0; padding: 0; }
+      nav.main a {
+        display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 0.8rem;
+        color: var(--ink); text-decoration: none; font-weight: 600; font-size: 0.98rem;
+        border-bottom: 3px solid transparent;
+      }
+      nav.main a:hover, nav.main a:focus-visible { border-bottom-color: var(--saffron); color: var(--maroon); }
+      .nav-toggle {
+        display: none; margin-left: auto; background: none; border: 1px solid var(--line);
+        border-radius: 0.4rem; padding: 0.4rem 0.7rem; font: inherit; font-weight: 700; color: var(--ink); cursor: pointer;
+        min-width: 2.75rem; min-height: 2.75rem;
+      }
+      @media (max-width: 56rem) {
+        .nav-toggle { display: inline-flex; align-items: center; justify-content: center; }
+        nav.main { display: none; position: absolute; left: 0; right: 0; top: 100%; background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: var(--shadow); }
+        nav.main.open { display: block; }
+        nav.main ul { flex-direction: column; padding: 0.5rem 1.25rem 1rem; }
+        nav.main a { width: 100%; }
+      }
+
+      /* ---------- hero ---------- */
+      /* split hero: half content, half image */
+      .hero {
+        display: grid; grid-template-columns: 1fr 1fr;
+        background: var(--maroon-poster); color: #fff;
+        border-bottom: 3px solid var(--gold);
+      }
+      .hero-content { display: flex; align-items: center; }
+      .hero-inner {
+        padding: 4.5rem 2.5rem 4.5rem max(1.25rem, calc((100vw - 72rem) / 2 + 1.25rem));
+        max-width: 40rem;
+      }
+      .hero-media {
+        background: #5a0e1e url("images/photo-001.jpg") center 38% / cover no-repeat;
+        min-height: 30rem;
+      }
+      @media (max-width: 56rem) {
+        .hero { grid-template-columns: 1fr; }
+        .hero-media { order: -1; min-height: 15rem; }
+        .hero-inner { padding: 2.5rem 1.25rem 3rem; }
+      }
+      .hero .te-greet { font-size: clamp(1.6rem, 4.5vw, 2.6rem); color: var(--gold-soft); font-weight: 700; margin: 0 0 0.4rem; }
+      @media (prefers-color-scheme: dark) { .hero .te-greet { color: #f3d489; } }
+      .hero h1 { font-size: clamp(2.4rem, 6vw, 4rem); font-weight: 700; margin-bottom: 0.9rem; }
+      .hero p.lede { font-size: 1.18rem; max-width: 38rem; margin: 0 0 1.6rem; color: #f7ecdc; }
+      .hero-ctas { display: flex; gap: 0.8rem; flex-wrap: wrap; }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+        min-height: 3rem; padding: 0.6rem 1.5rem; border-radius: 0.35rem;
+        font-weight: 700; text-decoration: none; border: 2px solid transparent; cursor: pointer; font-size: 1rem;
+      }
+      .btn-primary { background: var(--gold); color: #5a0e1e; border-color: var(--gold); }
+      .btn-primary:hover { filter: brightness(1.08); }
+      .btn-ghost { background: transparent; color: #fff; border-color: var(--gold); }
+      .btn-ghost:hover { background: rgba(201,162,39,0.18); }
+      .btn-maroon { background: var(--maroon-poster); color: #fff8e6; border-color: var(--gold); }
+      @media (prefers-color-scheme: dark) { .btn-maroon { color: #fff8e6; background: var(--maroon-poster); } }
+      .btn-maroon:hover { filter: brightness(1.1); }
+      .btn-outline { background: transparent; color: var(--maroon); border-color: var(--maroon); }
+      .btn-outline:hover { background: var(--gold-soft); }
+      .hero-tagline { color: var(--gold); font-weight: 700; letter-spacing: 0.02em; font-size: 1.05rem; margin: 0.2rem 0 0.1rem; }
+      .hero-tagline-en { color: #fdf3e3; font-style: italic; font-family: "Cormorant Garamond", serif; font-size: 1.25rem; margin: 0 0 1rem; }
+
+      /* leadership poster section */
+      .leadership { background: var(--maroon-poster); color: var(--cream); padding: 3.5rem 0 3.8rem; border-top: 3px solid var(--gold); border-bottom: 3px solid var(--gold); position: relative; }
+      .leadership::before { content:""; position:absolute; inset: 0.75rem; border: 1px solid rgba(201,162,39,0.55); pointer-events:none; }
+      .leadership .wrap { position: relative; }
+      .leadership-head { text-align: center; max-width: 44rem; margin: 0 auto 2rem; }
+      .leadership-head .pata-mark { font-family: "Cormorant Garamond", serif; letter-spacing: 0.28em; font-weight: 700; color: var(--gold); font-size: 1.1rem; text-transform: uppercase; }
+      .leadership-head h2 { color: var(--gold); font-size: clamp(2rem, 4vw, 2.8rem); margin: 0.4rem 0 0.3rem; }
+      .leadership-head .years { letter-spacing: 0.22em; color: #fff; font-weight: 600; font-size: 0.95rem; }
+      .leadership-head .tag-telugu { color: var(--gold); font-size: 1.15rem; font-weight: 700; margin-top: 0.9rem; }
+      .leadership-head .tag-en { color: var(--cream); font-family: "Cormorant Garamond", serif; font-style: italic; font-size: 1.3rem; margin-top: 0.2rem; }
+      .leader-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; max-width: 56rem; margin: 0 auto; }
+      @media (max-width: 40rem) { .leader-grid { grid-template-columns: 1fr; max-width: 22rem; } }
+      .leader-card { text-align: center; padding: 1.6rem 1rem 1.4rem; border: 1px solid rgba(201,162,39,0.65); background: rgba(0,0,0,0.12); }
+      .leader-card .avatar { width: 7.5rem; height: 7.5rem; margin: 0 auto 1rem; border-radius: 50%; border: 2px solid var(--gold); display: flex; align-items: center; justify-content: center; font-family: "Cormorant Garamond", serif; font-size: 2rem; font-weight: 700; color: var(--maroon-poster); background: var(--cream); }
+      .leader-card h3 { color: #ffffff; font-size: 1.55rem; line-height: 1.1; }
+      .leader-card .role { color: var(--gold); letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700; font-size: 0.85rem; margin-top: 0.45rem; }
+      .leader-card .role::before { content:""; display:block; width:2rem; height:2px; background:var(--gold); margin:0.6rem auto; }
+      .leadership-foot { text-align: center; margin-top: 1.8rem; color: var(--cream); }
+      .leadership-foot p { margin: 0.2rem 0; }
+      .leadership-foot a { color: var(--gold); }
+
+      /* ---------- sections ---------- */
+      section { padding: 4.25rem 0; }
+      section.alt { background: var(--bg-alt); }
+      .sec-head { max-width: 44rem; margin-bottom: 2.2rem; }
+      .sec-head .te-accent { color: var(--saffron); font-weight: 700; font-size: 1.15rem; margin: 0 0 0.2rem; }
+      .sec-head h2 { font-size: clamp(2rem, 4.5vw, 2.9rem); font-weight: 700; }
+      .sec-head h2::after { content: ""; display: block; width: 3.2rem; height: 0.22rem; background: var(--saffron); margin-top: 0.7rem; border-radius: 2px; }
+      .sec-head p { color: var(--ink-soft); margin: 1rem 0 0; }
+
+      .welcome-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 2.5rem; align-items: start; }
+      @media (max-width: 56rem) { .welcome-grid { grid-template-columns: 1fr; } }
+      .welcome-grid figure { margin: 0; }
+      .welcome-grid figure img { border-radius: 0.5rem; box-shadow: var(--shadow); aspect-ratio: 4/3; object-fit: cover; width: 100%; }
+      .welcome-grid figcaption { font-size: 0.88rem; color: var(--ink-soft); margin-top: 0.5rem; }
+      .welcome-grid h3 { font-size: 1.9rem; margin-bottom: 0.8rem; }
+      .welcome-grid p { margin: 0 0 1rem; }
+      .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.6rem; }
+      @media (max-width: 40rem) { .pillars { grid-template-columns: 1fr; } }
+      .pillar { background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--gold); border-radius: 0.4rem; padding: 1.1rem 1.2rem; }
+      .pillar h4 { margin: 0 0 0.35rem; font-size: 1.05rem; }
+      .pillar p { margin: 0; font-size: 0.95rem; color: var(--ink-soft); }
+
+      /* events */
+      .event-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.6rem; }
+      @media (max-width: 56rem) { .event-grid { grid-template-columns: 1fr; } }
+      .event-card { background: var(--surface); border: 1px solid var(--line); border-radius: 0.55rem; overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+      .event-card img { aspect-ratio: 16/8; object-fit: cover; width: 100%; }
+      .event-body { padding: 1.4rem 1.5rem 1.6rem; display: flex; flex-direction: column; gap: 0.6rem; flex: 1; }
+      .event-meta { display: flex; align-items: baseline; gap: 0.9rem; flex-wrap: wrap; }
+      .event-date {
+        background: var(--maroon-poster); color: var(--gold); border: 1px solid var(--gold); border-radius: 0.35rem; padding: 0.3rem 0.7rem;
+        font-weight: 700; font-size: 0.92rem; white-space: nowrap;
+      }
+      .event-venue { color: var(--ink-soft); font-size: 0.95rem; }
+      .event-body h3 { font-size: 1.65rem; }
+      .event-body h3 .te { font-size: 1.25rem; color: var(--saffron); }
+      .event-body p { margin: 0; color: var(--ink-soft); }
+      .event-foot { margin-top: auto; padding-top: 0.8rem; display: flex; gap: 0.7rem; flex-wrap: wrap; align-items: center; }
+      .price-note { font-size: 0.95rem; font-weight: 600; }
+
+      .calc { border: 1px dashed var(--gold); border-radius: 0.45rem; padding: 1rem 1.1rem; margin-top: 0.6rem; background: var(--bg); }
+      .calc h4 { margin: 0 0 0.6rem; font-size: 1rem; }
+      .calc-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.3rem 0; }
+      .calc-row label { font-size: 0.98rem; }
+      .stepper { display: inline-flex; align-items: center; gap: 0.55rem; }
+      .stepper button {
+        width: 2.5rem; height: 2.5rem; border-radius: 50%; border: 1px solid var(--line);
+        background: var(--surface); color: var(--ink); font-size: 1.15rem; font-weight: 700; cursor: pointer; line-height: 1;
+      }
+      .stepper button:hover { border-color: var(--saffron); color: var(--maroon); }
+      .stepper output { min-width: 1.6rem; text-align: center; font-weight: 700; }
+      .calc-total { border-top: 1px solid var(--line); margin-top: 0.6rem; padding-top: 0.6rem; display: flex; justify-content: space-between; font-weight: 700; font-size: 1.1rem; }
+
+      .year-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 2rem; }
+      @media (max-width: 56rem) { .year-strip { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 26rem) { .year-strip { grid-template-columns: 1fr; } }
+      .year-item { text-align: center; padding: 1.1rem 0.8rem; border: 1px solid var(--line); border-radius: 0.45rem; background: var(--surface); }
+      .year-item .m { font-family: "Cormorant Garamond", serif; font-size: 1.35rem; font-weight: 700; color: var(--maroon); display: block; }
+      .year-item .n { font-weight: 600; }
+
+      /* membership */
+      .member-grid { display: grid; grid-template-columns: 1fr 1fr 1.2fr; gap: 1.6rem; align-items: stretch; }
+      @media (max-width: 56rem) { .member-grid { grid-template-columns: 1fr; } }
+      .plan { background: var(--surface); border: 1px solid var(--line); border-radius: 0.55rem; padding: 1.7rem 1.6rem; display: flex; flex-direction: column; }
+      .plan.featured { border: 2px solid var(--gold); box-shadow: var(--shadow); }
+      .plan .tag { align-self: flex-start; background: var(--gold-soft); color: var(--ink); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.2rem 0.6rem; border-radius: 2rem; margin-bottom: 0.8rem; }
+      .plan h3 { font-size: 1.55rem; }
+      .plan .price { font-family: "Cormorant Garamond", serif; font-size: 3rem; font-weight: 700; color: var(--maroon); line-height: 1; margin: 0.6rem 0 0.2rem; }
+      .plan .per { color: var(--ink-soft); margin: 0 0 1rem; }
+      .plan ul { margin: 0 0 1.4rem; padding-left: 1.15rem; color: var(--ink-soft); }
+      .plan .btn { margin-top: auto; }
+      form.join { background: var(--surface); border: 1px solid var(--line); border-radius: 0.55rem; padding: 1.7rem 1.6rem; }
+      form.join h3 { font-size: 1.55rem; margin-bottom: 0.4rem; }
+      form.join p { color: var(--ink-soft); margin: 0 0 1.1rem; font-size: 0.97rem; }
+      .field { margin-bottom: 0.9rem; }
+      .field label { display: block; font-weight: 600; font-size: 0.95rem; margin-bottom: 0.3rem; }
+      .field input, .field select {
+        width: 100%; font: inherit; padding: 0.55rem 0.7rem; border: 1px solid var(--line);
+        border-radius: 0.35rem; background: var(--bg); color: var(--ink); min-height: 2.75rem;
+      }
+      .form-note { font-size: 0.88rem; color: var(--ink-soft); margin-top: 0.8rem; }
+
+      /* sponsorship */
+      .sponsor-layout { display: grid; grid-template-columns: 7fr 5fr; gap: 2.2rem; align-items: start; }
+      @media (max-width: 56rem) { .sponsor-layout { grid-template-columns: 1fr; } }
+      table.rates { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--line); border-radius: 0.55rem; overflow: hidden; }
+      table.rates caption { text-align: left; font-weight: 700; padding: 0 0 0.7rem; font-size: 1.05rem; }
+      table.rates th, table.rates td { padding: 0.85rem 1rem; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+      table.rates thead th { background: var(--maroon-poster); color: var(--gold); font-size: 0.95rem; border-bottom: 2px solid var(--gold); }
+      @media (prefers-color-scheme: dark) { table.rates thead th { background: var(--maroon-poster); color: var(--gold); } }
+      table.rates td.num, table.rates th.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+      table.rates tbody tr:last-child td { border-bottom: none; }
+      table.rates .tier { font-weight: 700; }
+      table.rates .incl { display: block; font-weight: 400; color: var(--ink-soft); font-size: 0.9rem; margin-top: 0.15rem; }
+      @media (max-width: 40rem) {
+        table.rates thead { display: none; }
+        table.rates, table.rates tbody, table.rates tr, table.rates td { display: block; width: 100%; }
+        table.rates tr { padding: 0.7rem 0; border-bottom: 1px solid var(--line); }
+        table.rates td { border-bottom: none; padding: 0.25rem 1rem; }
+        table.rates td.num { text-align: left; }
+        table.rates td.num::before { content: attr(data-label) ": "; font-weight: 700; color: var(--ink-soft); }
+      }
+      .sponsor-side { background: var(--surface); border: 1px solid var(--line); border-radius: 0.55rem; padding: 1.6rem; }
+      .sponsor-side h3 { font-size: 1.5rem; margin-bottom: 0.6rem; }
+      .sponsor-side ul { padding-left: 1.15rem; color: var(--ink-soft); margin: 0 0 1.2rem; }
+      .sponsor-side p { color: var(--ink-soft); }
+
+      /* gallery */
+      .collection + .collection { margin-top: 3.2rem; }
+      .collection-head { margin-bottom: 1.1rem; }
+      .collection-head h3 { font-size: 1.8rem; display: inline; margin-right: 0.8rem; }
+      .collection-head .count { color: var(--saffron); font-weight: 700; font-size: 0.95rem; white-space: nowrap; }
+      .collection-head p { color: var(--ink-soft); margin: 0.35rem 0 0; max-width: 46rem; }
+      .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+      @media (max-width: 56rem) { .gallery-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 26rem) { .gallery-grid { grid-template-columns: 1fr; } }
+      .gallery-grid figure { margin: 0; position: relative; border-radius: 0.5rem; overflow: hidden; cursor: zoom-in; }
+      .gallery-grid img { aspect-ratio: 4/3; object-fit: cover; width: 100%; transition: transform 0.35s ease; }
+      .gallery-grid figure:hover img { transform: scale(1.04); }
+      .gallery-grid figcaption {
+        position: absolute; left: 0; right: 0; bottom: 0; padding: 1.6rem 0.9rem 0.6rem;
+        background: linear-gradient(180deg, transparent, rgba(20,6,8,0.82)); color: #fdf3e3; font-size: 0.92rem; font-weight: 600;
+      }
+      dialog#lightbox { border: none; border-radius: 0.6rem; padding: 0; max-width: min(60rem, 94vw); background: var(--surface); color: var(--ink); }
+      dialog#lightbox::backdrop { background: rgba(10, 4, 4, 0.82); }
+      dialog#lightbox img { max-height: 76vh; width: 100%; object-fit: contain; background: #000; }
+      dialog#lightbox .lb-bar { display: flex; align-items: center; gap: 1rem; padding: 0.7rem 1rem; }
+      dialog#lightbox .lb-bar span { font-weight: 600; }
+      dialog#lightbox .lb-bar button { margin-left: auto; min-width: 2.75rem; min-height: 2.75rem; border-radius: 50%; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font-size: 1.1rem; cursor: pointer; }
+
+      /* community / volunteer */
+      .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; }
+      @media (max-width: 56rem) { .duo { grid-template-columns: 1fr; } }
+      .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 0.55rem; padding: 1.7rem 1.6rem; }
+      .panel h3 { font-size: 1.55rem; margin-bottom: 0.5rem; }
+      .panel p { color: var(--ink-soft); margin: 0 0 1rem; }
+      .panel ul { color: var(--ink-soft); padding-left: 1.15rem; margin: 0 0 1.2rem; }
+      .news-row { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+      .news-row input {
+        flex: 1 1 12rem; font: inherit; padding: 0.55rem 0.7rem; border: 1px solid var(--line);
+        border-radius: 0.35rem; background: var(--bg); color: var(--ink); min-height: 3rem;
+      }
+
+      /* build choices */
+      .choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+      @media (max-width: 56rem) { .choices { grid-template-columns: 1fr; } }
+      .choice { background: var(--surface); border: 1px solid var(--line); border-radius: 0.55rem; padding: 1.5rem 1.4rem; }
+      .choice.pick { border: 2px solid var(--gold); box-shadow: var(--shadow); }
+      .choice .tag { display: inline-block; background: var(--gold-soft); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.2rem 0.6rem; border-radius: 2rem; margin-bottom: 0.7rem; }
+      .choice h3 { font-size: 1.4rem; margin-bottom: 0.4rem; }
+      .choice .cost { font-weight: 700; color: var(--maroon); margin: 0 0 0.7rem; }
+      .choice ul { padding-left: 1.1rem; color: var(--ink-soft); margin: 0; font-size: 0.97rem; }
+
+      /* footer */
+      footer.site { background: var(--maroon-poster); color: #f3e4cd; padding: 3.2rem 0 2rem; border-top: 3px solid var(--gold); }
+      @media (prefers-color-scheme: dark) { footer.site { background: var(--maroon-poster); } }
+      .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2rem; }
+      @media (max-width: 56rem) { .foot-grid { grid-template-columns: 1fr; } }
+      footer.site h3 { color: #fdf3e3; font-size: 1.35rem; margin-bottom: 0.7rem; }
+      footer.site a { color: #f3cf8e; }
+      footer.site ul { list-style: none; padding: 0; margin: 0; }
+      footer.site li { margin-bottom: 0.35rem; }
+      footer.site li a { text-decoration: none; display: inline-flex; align-items: center; min-height: 2rem; }
+      footer.site li a:hover { text-decoration: underline; }
+      .foot-base { border-top: 1px solid rgba(243, 228, 205, 0.25); margin-top: 2.2rem; padding-top: 1.2rem; font-size: 0.9rem; color: #d9c39e; display: flex; gap: 1rem; flex-wrap: wrap; justify-content: space-between; }
+    </style>
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="wrap">
+        <span class="te te-name" lang="te">మన సంస్కృతి – మన గర్వం – మన PATA</span>
+        <span class="spacer"></span>
+        <a href="mailto:Pittsburgh.Telugu@gmail.com">Pittsburgh.Telugu@gmail.com</a>
+        <a href="https://www.instagram.com/PATA_pittsburgh" target="_blank" rel="noopener">Instagram — @PATA_pittsburgh</a>
+        <a href="https://www.facebook.com/pata.pittsburgh" target="_blank" rel="noopener">Facebook — @pata.pittsburgh</a>
+        <a class="btn-donate" href="index.html#donate">Donate Now</a>
+      </div>
+    </div>
+
+    <header class="site">
+      <div class="wrap nav-row">
+        <a class="brand" href="index.html" aria-label="PATA home">
+          <img class="brand-mark" src="images/photo-002.png" alt="PATA logo — Pittsburgh Area Telugu Association" width="512" height="512" />
+          <span>
+            <span class="brand-name">Pittsburgh Area Telugu Association</span><br />
+            <span class="brand-sub">PATA · Pittsburgh, PA</span>
+          </span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
+        <nav class="main" id="mainNav" aria-label="Main">
+          <ul>
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#leadership">Leadership</a></li>
+            <li><a href="index.html#events">Events</a></li>
+            <li><a href="index.html#membership">Join &amp; Sponsor</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="places.html">Places</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- CONTACT -->
+      <section id="contact">
+        <div class="wrap">
+          <div class="sec-head">
+            <p class="te-accent te" lang="te">సంప్రదించండి</p>
+            <h2>Contact PATA</h2>
+            <p>Questions about events, membership, sponsorship, or volunteering — reach us any of these ways. Event dates are announced on Facebook and Instagram first.</p>
+          </div>
+          <div class="duo">
+            <div class="panel">
+              <h3>Email</h3>
+              <p>Write to the PATA team — membership, sponsorship, and general questions all land in the same inbox.</p>
+              <a class="btn btn-maroon" href="mailto:Pittsburgh.Telugu@gmail.com">Pittsburgh.Telugu@gmail.com</a>
+            </div>
+            <div class="panel">
+              <h3>Facebook</h3>
+              <p>Event announcements, photo albums, and sponsor spotlights.</p>
+              <a class="btn btn-outline" href="https://www.facebook.com/pata.pittsburgh" target="_blank" rel="noopener">Facebook — @pata.pittsburgh</a>
+            </div>
+            <div class="panel">
+              <h3>Instagram</h3>
+              <p>Photos and reels from every celebration.</p>
+              <a class="btn btn-outline" href="https://www.instagram.com/PATA_pittsburgh" target="_blank" rel="noopener">Instagram — @PATA_pittsburgh</a>
+            </div>
+            <div class="panel">
+              <h3>Leadership 2027–28</h3>
+              <ul>
+                <li><strong>Archana Kondapi</strong> — President</li>
+                <li><strong>Divya Mukta</strong> — Secretary</li>
+                <li><strong>Tejasvi Kondamuru</strong> — Treasurer</li>
+              </ul>
+              <p>PO Box 400, Monroeville, PA</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+<!-- FOOTER / CONTACT -->
+    <footer class="site">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <h3 style="color:var(--gold);">Pittsburgh Area Telugu Association</h3>
+            <p class="te" lang="te" style="color:var(--gold);">మన సంస్కృతి – మన గర్వం – మన PATA</p>
+            <p style="font-weight:700;color:#fff;">Mana Samskruti – Mana Garvam – Mana PATA</p>
+            <p style="font-style:italic;">Together for Our Community, Together for PATA!</p>
+            <p>A non-profit devoted to awareness and promotion of Telugu culture in the Pittsburgh area — Sankranti, Ugadi, Deepavali, summer picnic, special cultural events and sports celebrations.</p>
+            <p>PO Box 400, Monroeville, PA</p>
+          </div>
+          <div>
+            <h3 style="color:var(--gold);">Explore</h3>
+            <ul>
+              <li><a href="index.html#about">About PATA</a></li>
+              <li><a href="index.html#leadership">Leadership 2027–28</a></li>
+              <li><a href="index.html#events">Events</a></li>
+              <li><a href="index.html#membership">Sponsorship &amp; Membership</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="places.html">Places to Visit</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="color:var(--gold);">Leadership 2027–28 &amp; Contact</h3>
+            <ul>
+              <li><span style="color:#fff;font-weight:700;">Archana Kondapi</span> — <span style="color:var(--gold);letter-spacing:0.08em;">PRESIDENT</span></li>
+              <li><span style="color:#fff;font-weight:700;">Divya Mukta</span> — <span style="color:var(--gold);letter-spacing:0.08em;">SECRETARY</span></li>
+              <li><span style="color:#fff;font-weight:700;">Tejasvi Kondamuru</span> — <span style="color:var(--gold);letter-spacing:0.08em;">TREASURER</span></li>
+              <li><a href="mailto:Pittsburgh.Telugu@gmail.com">Pittsburgh.Telugu@gmail.com</a></li>
+              <li><a href="https://www.instagram.com/PATA_pittsburgh" target="_blank" rel="noopener">Instagram — @PATA_pittsburgh</a></li>
+              <li><a href="https://www.facebook.com/pata.pittsburgh" target="_blank" rel="noopener">Facebook — @pata.pittsburgh</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="foot-base">
+          <span>© <span id="year">2026</span> Pittsburgh Area Telugu Association (PATA). Demo website — structure modeled on pghtamils.org.</span>
+          <span>Gallery photos are PATA&rsquo;s own, from event albums shared by the community; a few event-card images are illustrative.</span>
+        </div>
+      </div>
+    </footer>
+
+        <script>
+      (function () {
+        // Mobile nav
+        var toggle = document.getElementById('navToggle');
+        var nav = document.getElementById('mainNav');
+        toggle.addEventListener('click', function () {
+          var open = nav.classList.toggle('open');
+          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        nav.addEventListener('click', function (e) {
+          if (e.target.tagName === 'A') {
+            nav.classList.remove('open');
+            toggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+
+        document.getElementById('year').textContent = new Date().getFullYear();
+      })();
+    </script>
+  </body>
+</html>
