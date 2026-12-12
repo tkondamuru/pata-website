@@ -709,6 +709,10 @@
             root.addEventListener('mouseleave', restart);
             root.addEventListener('focusin', function () { clearInterval(timer); });
             root.addEventListener('focusout', restart);
+            var prev = root.querySelector('.hero-prev');
+            var next = root.querySelector('.hero-next');
+            if (prev) prev.addEventListener('click', function () { go(i - 1); restart(); });
+            if (next) next.addEventListener('click', function () { go(i + 1); restart(); });
             var startX = null;
             root.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; clearInterval(timer); }, { passive: true });
             root.addEventListener('touchend', function (e) {
