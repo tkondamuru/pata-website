@@ -176,9 +176,12 @@
       }
       .hero .te-greet { font-size: clamp(1.6rem, 4.5vw, 2.6rem); color: var(--gold-soft); font-weight: 700; margin: 0 0 0.4rem; }
       @media (prefers-color-scheme: dark) { .hero .te-greet { color: #f3d489; } }
-      .hero-liner { font-size: clamp(1.5rem, 3.6vw, 2.4rem); font-weight: 700; color: #fdf3e3; margin: 0 0 1.4rem; }
-      .hero-jubilee { margin: 1.3rem 0 0; color: var(--gold); font-weight: 700; letter-spacing: 0.06em; font-size: 1.02rem; }
-      .hero-ctas { display: flex; gap: 0.8rem; flex-wrap: wrap; }
+      .hero-liner { font-size: clamp(1.5rem, 3.6vw, 2.4rem); font-weight: 700; color: #fdf3e3; margin: 0; }
+      .hero-jubilee { margin: 0.9rem 0 0; color: var(--gold); font-weight: 700; letter-spacing: 0.06em; font-size: 1.02rem; }
+      .hero-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; width: 2.6rem; height: 2.6rem; border-radius: 50%; border: 1px solid rgba(253, 243, 227, 0.45); background: rgba(58, 10, 10, 0.55); color: #fdf3e3; font-size: 1.5rem; line-height: 1; cursor: pointer; display: grid; place-items: center; }
+      .hero-arrow:hover { background: rgba(58, 10, 10, 0.8); }
+      .hero-prev { left: 0.8rem; }
+      .hero-next { right: 0.8rem; }
       .btn {
         display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
         min-height: 3rem; padding: 0.6rem 1.5rem; border-radius: 0.35rem;
@@ -401,13 +404,11 @@
           <div class="hero-slide contain">
             <img src="images/leadership-poster.jpg" alt="PATA Leadership 2027–28: Archana Kondapi, President; Divya Mukta, Secretary; Tejasvi Kondamuru, Treasurer" />
           </div>
+          <button class="hero-arrow hero-prev" type="button" aria-label="Previous photo">&#8249;</button>
+          <button class="hero-arrow hero-next" type="button" aria-label="Next photo">&#8250;</button>
         </div>
         <div class="hero-below">
           <h1 class="hero-liner te" lang="te">అందరికీ స్వాగతం! మన సంస్కృతి – మన గర్వం – మన PATA</h1>
-          <div class="hero-ctas">
-            <a class="btn btn-primary" href="#sponsorship">Become a Sponsor</a>
-            <a class="btn btn-ghost" href="#events">See Upcoming Events</a>
-          </div>
           <p class="hero-jubilee">✦ Swarna Mahotsavam 1976–2026 · Celebrating 50 years of PATA ✦</p>
         </div>
       </div>
@@ -573,7 +574,7 @@
               <a class="btn btn-maroon" href="mailto:Pittsburgh.Telugu@gmail.com?subject=PATA%20sponsorship%20%E2%80%94%20Website%20Homepage%20Plus%20%281000%29">Become a Sponsor</a>
             </div>
             <div class="plan">
-              <h3>Individual Women Business</h3>
+              <h3>Women Business</h3>
               <p class="price">$125</p>
               <p class="per">per year</p>
               <ul>
