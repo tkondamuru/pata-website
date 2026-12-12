@@ -139,30 +139,51 @@
       }
 
       /* ---------- hero ---------- */
-      /* split hero: half content, half image */
+      /* full-width image, headline over it on a maroon scrim (the photo is
+         bright, so text needs the dark gradient to read), lede + buttons
+         below on solid maroon. No split columns: the panorama photo
+         (1200x493) keeps its natural shape, never stretched. */
       .hero {
-        display: grid; grid-template-columns: 1fr 1fr;
         background: var(--maroon-poster); color: #fff;
         border-bottom: 3px solid var(--gold);
-      }
-      .hero-content { display: flex; align-items: center; }
-      .hero-inner {
-        padding: 4.5rem 2.5rem 4.5rem max(1.25rem, calc((100vw - 72rem) / 2 + 1.25rem));
-        max-width: 40rem;
+        padding-top: 1.25rem;
       }
       .hero-media {
-        background: #5a0e1e url("images/photo-001.jpg") center 38% / cover no-repeat;
-        min-height: 30rem;
+        position: relative;
+        max-width: calc(72rem - 2.5rem); margin: 0 auto;
+        border-radius: 1.1rem; overflow: hidden;
+        box-shadow: 0 18px 44px rgba(0,0,0,0.35);
       }
+      @media (max-width: 74rem) {
+        .hero-media { margin: 0 1.25rem; }
+      }
+      .hero-media img {
+        display: block; width: 100%;
+        aspect-ratio: 1200 / 493; max-height: 34rem;
+        object-fit: cover; object-position: center 38%;
+      }
+      .hero-overlay {
+        position: absolute; inset: 0;
+        display: flex; align-items: flex-end;
+        background: linear-gradient(to top,
+          rgba(58, 6, 18, 0.92) 0%,
+          rgba(58, 6, 18, 0.55) 34%,
+          rgba(58, 6, 18, 0) 62%);
+      }
+      .hero-overlay-inner {
+        width: 100%; max-width: 72rem; margin: 0 auto;
+        padding: 2rem 1.25rem 1.4rem;
+      }
+      .hero-below { max-width: 72rem; margin: 0 auto; padding: 1.6rem 1.25rem 2.6rem; }
       @media (max-width: 56rem) {
-        .hero { grid-template-columns: 1fr; }
-        .hero-media { order: -1; min-height: 15rem; }
-        .hero-inner { padding: 2.5rem 1.25rem 3rem; }
+        .hero-media img { aspect-ratio: 4 / 3; max-height: none; }
+        .hero-overlay-inner { padding: 1.2rem 1.25rem 1rem; }
+        .hero-below { padding: 1.3rem 1.25rem 2.2rem; }
       }
       .hero .te-greet { font-size: clamp(1.6rem, 4.5vw, 2.6rem); color: var(--gold-soft); font-weight: 700; margin: 0 0 0.4rem; }
       @media (prefers-color-scheme: dark) { .hero .te-greet { color: #f3d489; } }
-      .hero h1 { font-size: clamp(2.4rem, 6vw, 4rem); font-weight: 700; margin-bottom: 0.9rem; }
-      .hero p.lede { font-size: 1.18rem; max-width: 38rem; margin: 0 0 1.6rem; color: #f7ecdc; }
+      .hero h1 { font-size: clamp(2.2rem, 5.5vw, 3.8rem); font-weight: 700; margin: 0; max-width: 22ch; text-shadow: 0 2px 14px rgba(0,0,0,0.45); }
+      .hero p.lede { font-size: 1.18rem; max-width: 46rem; margin: 0 0 1.6rem; color: #f7ecdc; }
       .hero-ctas { display: flex; gap: 0.8rem; flex-wrap: wrap; }
       .btn {
         display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
@@ -214,7 +235,7 @@
       .welcome-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 2.5rem; align-items: start; }
       @media (max-width: 56rem) { .welcome-grid { grid-template-columns: 1fr; } }
       .welcome-grid figure { margin: 0; }
-      .welcome-grid figure img { border-radius: 0.5rem; box-shadow: var(--shadow); aspect-ratio: 4/3; object-fit: cover; width: 100%; }
+      .welcome-grid figure img { border-radius: 0.9rem; box-shadow: var(--shadow); aspect-ratio: 4/3; object-fit: cover; width: 100%; }
       .welcome-grid figcaption { font-size: 0.88rem; color: var(--ink-soft); margin-top: 0.5rem; }
       .welcome-grid h3 { font-size: 1.9rem; margin-bottom: 0.8rem; }
       .welcome-grid p { margin: 0 0 1rem; }
@@ -227,7 +248,7 @@
       /* events */
       .event-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.6rem; }
       @media (max-width: 56rem) { .event-grid { grid-template-columns: 1fr; } }
-      .event-card { background: var(--surface); border: 1px solid var(--line); border-radius: 0.55rem; overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+      .event-card { background: var(--surface); border: 1px solid var(--line); border-radius: 0.9rem; overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; }
       .event-card img { aspect-ratio: 16/8; object-fit: cover; width: 100%; }
       .event-body { padding: 1.4rem 1.5rem 1.6rem; display: flex; flex-direction: column; gap: 0.6rem; flex: 1; }
       .event-meta { display: flex; align-items: baseline; gap: 0.9rem; flex-wrap: wrap; }
@@ -318,7 +339,7 @@
       .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
       @media (max-width: 56rem) { .gallery-grid { grid-template-columns: repeat(2, 1fr); } }
       @media (max-width: 26rem) { .gallery-grid { grid-template-columns: 1fr; } }
-      .gallery-grid figure { margin: 0; position: relative; border-radius: 0.5rem; overflow: hidden; cursor: zoom-in; }
+      .gallery-grid figure { margin: 0; position: relative; border-radius: 0.9rem; overflow: hidden; cursor: zoom-in; }
       .gallery-grid img { aspect-ratio: 4/3; object-fit: cover; width: 100%; transition: transform 0.35s ease; }
       .gallery-grid figure:hover img { transform: scale(1.04); }
       .gallery-grid figcaption {
@@ -327,7 +348,7 @@
       }
       dialog#lightbox { border: none; border-radius: 0.6rem; padding: 0; max-width: min(60rem, 94vw); background: var(--surface); color: var(--ink); }
       dialog#lightbox::backdrop { background: rgba(10, 4, 4, 0.82); }
-      dialog#lightbox img { max-height: 76vh; width: 100%; object-fit: contain; background: #000; }
+      dialog#lightbox img { border-radius: 0.75rem; max-height: 76vh; width: 100%; object-fit: contain; background: #000; }
       dialog#lightbox .lb-bar { display: flex; align-items: center; gap: 1rem; padding: 0.7rem 1rem; }
       dialog#lightbox .lb-bar span { font-weight: 600; }
       dialog#lightbox .lb-bar button { margin-left: auto; min-width: 2.75rem; min-height: 2.75rem; border-radius: 50%; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font-size: 1.1rem; cursor: pointer; }
@@ -407,22 +428,26 @@
     </header>
 
     <main id="top">
-      <!-- HERO: half content, half image -->
+      <!-- HERO: full-width image, headline over it, lede + buttons below -->
       <div class="hero" id="home">
-        <div class="hero-content">
-          <div class="hero-inner">
-            <p class="te-greet te" lang="te">అందరికీ స్వాగతం!</p>
-            <p class="hero-tagline">Mana Samskruti – Mana Garvam – Mana PATA</p>
-            <p class="hero-tagline-en">Together for Our Community, Together for PATA!</p>
-            <h1>Pittsburgh&rsquo;s Telugu community, together.</h1>
-            <p class="lede">PATA is a non-profit devoted to awareness and promotion of Telugu culture in the Pittsburgh area — bringing families together for Sankranti, Ugadi and Deepavali every year, a summer picnic, and special cultural events and sports celebrations through the year.</p>
-            <div class="hero-ctas">
-              <a class="btn btn-primary" href="#membership">Become a Member</a>
-              <a class="btn btn-ghost" href="#events">See Upcoming Events</a>
+        <div class="hero-media">
+          <img src="images/photo-001.jpg" alt="PATA families gathered at a community celebration" />
+          <div class="hero-overlay">
+            <div class="hero-overlay-inner">
+              <p class="te-greet te" lang="te">అందరికీ స్వాగతం!</p>
+              <p class="hero-tagline">Mana Samskruti – Mana Garvam – Mana PATA</p>
+              <p class="hero-tagline-en">Together for Our Community, Together for PATA!</p>
+              <h1>Pittsburgh&rsquo;s Telugu community, together.</h1>
             </div>
           </div>
         </div>
-        <div class="hero-media" role="img" aria-label="PATA families gathered at a community celebration"></div>
+        <div class="hero-below">
+          <p class="lede">PATA is a non-profit devoted to awareness and promotion of Telugu culture in the Pittsburgh area — bringing families together for Sankranti, Ugadi and Deepavali every year, a summer picnic, and special cultural events and sports celebrations through the year.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#membership">Become a Member</a>
+            <a class="btn btn-ghost" href="#events">See Upcoming Events</a>
+          </div>
+        </div>
       </div>
 
 <!-- LEADERSHIP 2027-28 -->
