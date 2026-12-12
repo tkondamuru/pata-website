@@ -181,27 +181,6 @@
       .hero-tagline { color: var(--gold); font-weight: 700; letter-spacing: 0.02em; font-size: 1.05rem; margin: 0.2rem 0 0.1rem; }
       .hero-tagline-en { color: #fdf3e3; font-style: italic; font-family: "Cormorant Garamond", serif; font-size: 1.25rem; margin: 0 0 1rem; }
 
-      /* leadership poster section */
-      .leadership { background: var(--maroon-poster); color: var(--cream); padding: 3.5rem 0 3.8rem; border-top: 3px solid var(--gold); border-bottom: 3px solid var(--gold); position: relative; }
-      .leadership::before { content:""; position:absolute; inset: 0.75rem; border: 1px solid rgba(201,162,39,0.55); pointer-events:none; }
-      .leadership .wrap { position: relative; }
-      .leadership-head { text-align: center; max-width: 44rem; margin: 0 auto 2rem; }
-      .leadership-head .pata-mark { font-family: "Cormorant Garamond", serif; letter-spacing: 0.28em; font-weight: 700; color: var(--gold); font-size: 1.1rem; text-transform: uppercase; }
-      .leadership-head h2 { color: var(--gold); font-size: clamp(2rem, 4vw, 2.8rem); margin: 0.4rem 0 0.3rem; }
-      .leadership-head .years { letter-spacing: 0.22em; color: #fff; font-weight: 600; font-size: 0.95rem; }
-      .leadership-head .tag-telugu { color: var(--gold); font-size: 1.15rem; font-weight: 700; margin-top: 0.9rem; }
-      .leadership-head .tag-en { color: var(--cream); font-family: "Cormorant Garamond", serif; font-style: italic; font-size: 1.3rem; margin-top: 0.2rem; }
-      .leader-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; max-width: 56rem; margin: 0 auto; }
-      @media (max-width: 40rem) { .leader-grid { grid-template-columns: 1fr; max-width: 22rem; } }
-      .leader-card { text-align: center; padding: 1.6rem 1rem 1.4rem; border: 1px solid rgba(201,162,39,0.65); background: rgba(0,0,0,0.12); }
-      .leader-card .avatar { width: 7.5rem; height: 7.5rem; margin: 0 auto 1rem; border-radius: 50%; border: 2px solid var(--gold); display: flex; align-items: center; justify-content: center; font-family: "Cormorant Garamond", serif; font-size: 2rem; font-weight: 700; color: var(--maroon-poster); background: var(--cream); }
-      .leader-card h3 { color: #ffffff; font-size: 1.55rem; line-height: 1.1; }
-      .leader-card .role { color: var(--gold); letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700; font-size: 0.85rem; margin-top: 0.45rem; }
-      .leader-card .role::before { content:""; display:block; width:2rem; height:2px; background:var(--gold); margin:0.6rem auto; }
-      .leadership-foot { text-align: center; margin-top: 1.8rem; color: var(--cream); }
-      .leadership-foot p { margin: 0.2rem 0; }
-      .leadership-foot a { color: var(--gold); }
-
       /* ---------- sections ---------- */
       section { padding: 4.25rem 0; }
       section.alt { background: var(--bg-alt); }
@@ -225,8 +204,9 @@
       .pillar p { margin: 0; font-size: 0.95rem; color: var(--ink-soft); }
 
       /* events */
-      .event-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.6rem; }
-      @media (max-width: 56rem) { .event-grid { grid-template-columns: 1fr; } }
+      .event-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem; }
+      @media (max-width: 64rem) { .event-grid { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 36rem) { .event-grid { grid-template-columns: 1fr; } }
       .event-card { background: var(--surface); border: 1px solid var(--line); border-radius: 0.9rem; overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; }
       .event-card img { aspect-ratio: 16/8; object-fit: cover; width: 100%; }
       .event-body { padding: 1.4rem 1.5rem 1.6rem; display: flex; flex-direction: column; gap: 0.6rem; flex: 1; }
@@ -262,7 +242,7 @@
       .year-item .m { font-family: "Cormorant Garamond", serif; font-size: 1.35rem; font-weight: 700; color: var(--maroon); display: block; }
       .year-item .n { font-weight: 600; }
 
-      /* membership */
+      /* sponsorship */
       .member-grid { display: grid; grid-template-columns: 1fr 1fr 1.2fr; gap: 1.6rem; align-items: stretch; }
       @media (max-width: 56rem) { .member-grid { grid-template-columns: 1fr; } }
       .plan { background: var(--surface); border: 1px solid var(--line); border-radius: 0.55rem; padding: 1.7rem 1.6rem; display: flex; flex-direction: column; }
@@ -273,20 +253,8 @@
       .plan .per { color: var(--ink-soft); margin: 0 0 1rem; }
       .plan ul { margin: 0 0 1.4rem; padding-left: 1.15rem; color: var(--ink-soft); }
       .plan .btn { margin-top: auto; }
-      form.join { background: var(--surface); border: 1px solid var(--line); border-radius: 0.55rem; padding: 1.7rem 1.6rem; }
-      form.join h3 { font-size: 1.55rem; margin-bottom: 0.4rem; }
-      form.join p { color: var(--ink-soft); margin: 0 0 1.1rem; font-size: 0.97rem; }
-      .field { margin-bottom: 0.9rem; }
-      .field label { display: block; font-weight: 600; font-size: 0.95rem; margin-bottom: 0.3rem; }
-      .field input, .field select {
-        width: 100%; font: inherit; padding: 0.55rem 0.7rem; border: 1px solid var(--line);
-        border-radius: 0.35rem; background: var(--bg); color: var(--ink); min-height: 2.75rem;
-      }
-      .form-note { font-size: 0.88rem; color: var(--ink-soft); margin-top: 0.8rem; }
 
       /* sponsorship */
-      .sponsor-layout { display: grid; grid-template-columns: 7fr 5fr; gap: 2.2rem; align-items: start; }
-      @media (max-width: 56rem) { .sponsor-layout { grid-template-columns: 1fr; } }
       table.rates { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--line); border-radius: 0.55rem; overflow: hidden; }
       table.rates caption { text-align: left; font-weight: 700; padding: 0 0 0.7rem; font-size: 1.05rem; }
       table.rates th, table.rates td { padding: 0.85rem 1rem; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
@@ -346,8 +314,6 @@
       }
 
       /* build choices */
-      .choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
-      @media (max-width: 56rem) { .choices { grid-template-columns: 1fr; } }
       .choice { background: var(--surface); border: 1px solid var(--line); border-radius: 0.55rem; padding: 1.5rem 1.4rem; }
       .choice.pick { border: 2px solid var(--gold); box-shadow: var(--shadow); }
       .choice .tag { display: inline-block; background: var(--gold-soft); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.2rem 0.6rem; border-radius: 2rem; margin-bottom: 0.7rem; }
@@ -396,7 +362,7 @@
             <li><a href="index.html#home">Home</a></li>
             <li><a href="index.html#about">About</a></li>
             <li><a href="index.html#events">Events</a></li>
-            <li><a href="index.html#membership">Join &amp; Sponsor</a></li>
+            <li><a href="index.html#sponsorship">Sponsor</a></li>
             <li><a href="gallery.html">Gallery</a></li>
             <li><a href="places.html">Places</a></li>
             <li><a href="contact.html">Contact</a></li>
@@ -621,7 +587,7 @@
             <ul>
               <li><a href="index.html#about">About PATA</a></li>
               <li><a href="index.html#events">Events</a></li>
-              <li><a href="index.html#membership">Sponsorship &amp; Membership</a></li>
+              <li><a href="index.html#sponsorship">Sponsorship</a></li>
               <li><a href="gallery.html">Gallery</a></li>
               <li><a href="places.html">Places to Visit</a></li>
               <li><a href="contact.html">Contact</a></li>
@@ -640,8 +606,8 @@
           </div>
         </div>
         <div class="foot-base">
-          <span>© <span id="year">2026</span> Pittsburgh Area Telugu Association (PATA). Demo website — structure modeled on pghtamils.org.</span>
-          <span>Gallery photos are PATA&rsquo;s own, from event albums shared by the community; a few event-card images are illustrative.</span>
+          <span>© <span id="year">2026</span> Pittsburgh Area Telugu Association (PATA).</span>
+          <span>Gallery photos are PATA&rsquo;s own, from event albums shared by the community.</span>
         </div>
       </div>
     </footer>

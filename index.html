@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="data:," />
     <title>PATA — Pittsburgh Area Telugu Association</title>
-    <meta name="description" content="Pittsburgh Area Telugu Association (PATA): Sankranti, Ugadi, Deepavali and summer picnic celebrations, sponsorship and membership, photo gallery, and places to visit around Pittsburgh." />
+    <meta name="description" content="Pittsburgh Area Telugu Association (PATA): Sankranti, Ugadi, Deepavali and summer picnic celebrations, sponsorship, photo gallery, and places to visit around Pittsburgh." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600;700&display=swap" rel="stylesheet" />
@@ -181,16 +181,6 @@
       .hero-arrow:hover { background: rgba(58,6,18,0.85); }
       .hero-arrow.prev { left: 0.9rem; }
       .hero-arrow.next { right: 0.9rem; }
-      .hero-dots {
-        position: absolute; left: 0; right: 0; bottom: 0.8rem;
-        display: flex; gap: 0.5rem; justify-content: center; z-index: 2;
-      }
-      .hero-dots button {
-        width: 0.7rem; height: 0.7rem; border-radius: 50%;
-        border: 1px solid rgba(255,255,255,0.85);
-        background: rgba(58,6,18,0.45); cursor: pointer; padding: 0;
-      }
-      .hero-dots button.active { background: var(--gold); border-color: var(--gold); }
       .hero-below { max-width: 72rem; margin: 0 auto; padding: 1.8rem 1.25rem 2.6rem; }
       @media (max-width: 56rem) {
         .hero-carousel { aspect-ratio: 16 / 10; max-height: none; }
@@ -198,7 +188,7 @@
       }
       .hero .te-greet { font-size: clamp(1.6rem, 4.5vw, 2.6rem); color: var(--gold-soft); font-weight: 700; margin: 0 0 0.4rem; }
       @media (prefers-color-scheme: dark) { .hero .te-greet { color: #f3d489; } }
-      .hero h1 { font-size: clamp(2.2rem, 5.5vw, 3.6rem); font-weight: 700; margin: 0 0 1.4rem; max-width: 26ch; }
+      .hero-liner { font-size: clamp(1.5rem, 3.6vw, 2.4rem); font-weight: 700; color: #fdf3e3; margin: 0 0 1.4rem; }
       .hero-ctas { display: flex; gap: 0.8rem; flex-wrap: wrap; }
       .btn {
         display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
@@ -277,7 +267,7 @@
       .year-item .m { font-family: "Cormorant Garamond", serif; font-size: 1.35rem; font-weight: 700; color: var(--maroon); display: block; }
       .year-item .n { font-weight: 600; }
 
-      /* membership */
+      /* sponsorship */
       .member-grid { display: grid; grid-template-columns: 1fr 1fr 1.2fr; gap: 1.6rem; align-items: stretch; }
       @media (max-width: 56rem) { .member-grid { grid-template-columns: 1fr; } }
       .plan { background: var(--surface); border: 1px solid var(--line); border-radius: 0.55rem; padding: 1.7rem 1.6rem; display: flex; flex-direction: column; }
@@ -288,20 +278,8 @@
       .plan .per { color: var(--ink-soft); margin: 0 0 1rem; }
       .plan ul { margin: 0 0 1.4rem; padding-left: 1.15rem; color: var(--ink-soft); }
       .plan .btn { margin-top: auto; }
-      form.join { background: var(--surface); border: 1px solid var(--line); border-radius: 0.55rem; padding: 1.7rem 1.6rem; }
-      form.join h3 { font-size: 1.55rem; margin-bottom: 0.4rem; }
-      form.join p { color: var(--ink-soft); margin: 0 0 1.1rem; font-size: 0.97rem; }
-      .field { margin-bottom: 0.9rem; }
-      .field label { display: block; font-weight: 600; font-size: 0.95rem; margin-bottom: 0.3rem; }
-      .field input, .field select {
-        width: 100%; font: inherit; padding: 0.55rem 0.7rem; border: 1px solid var(--line);
-        border-radius: 0.35rem; background: var(--bg); color: var(--ink); min-height: 2.75rem;
-      }
-      .form-note { font-size: 0.88rem; color: var(--ink-soft); margin-top: 0.8rem; }
 
       /* sponsorship */
-      .sponsor-layout { display: grid; grid-template-columns: 7fr 5fr; gap: 2.2rem; align-items: start; }
-      @media (max-width: 56rem) { .sponsor-layout { grid-template-columns: 1fr; } }
       table.rates { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--line); border-radius: 0.55rem; overflow: hidden; }
       table.rates caption { text-align: left; font-weight: 700; padding: 0 0 0.7rem; font-size: 1.05rem; }
       table.rates th, table.rates td { padding: 0.85rem 1rem; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
@@ -361,8 +339,6 @@
       }
 
       /* build choices */
-      .choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
-      @media (max-width: 56rem) { .choices { grid-template-columns: 1fr; } }
       .choice { background: var(--surface); border: 1px solid var(--line); border-radius: 0.55rem; padding: 1.5rem 1.4rem; }
       .choice.pick { border: 2px solid var(--gold); box-shadow: var(--shadow); }
       .choice .tag { display: inline-block; background: var(--gold-soft); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.2rem 0.6rem; border-radius: 2rem; margin-bottom: 0.7rem; }
@@ -411,7 +387,7 @@
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#events">Events</a></li>
-            <li><a href="#membership">Join &amp; Sponsor</a></li>
+            <li><a href="#sponsorship">Sponsor</a></li>
             <li><a href="gallery.html">Gallery</a></li>
             <li><a href="places.html">Places</a></li>
             <li><a href="contact.html">Contact</a></li>
@@ -432,15 +408,11 @@
           </div>
           <button class="hero-arrow prev" type="button" aria-label="Previous slide">&#8249;</button>
           <button class="hero-arrow next" type="button" aria-label="Next slide">&#8250;</button>
-          <div class="hero-dots" role="tablist" aria-label="Choose slide"></div>
         </div>
         <div class="hero-below">
-          <p class="te-greet te" lang="te">అందరికీ స్వాగతం!</p>
-          <p class="hero-tagline">Mana Samskruti – Mana Garvam – Mana PATA</p>
-          <p class="hero-tagline-en">Together for Our Community, Together for PATA!</p>
-          <h1>Pittsburgh&rsquo;s Telugu community, together.</h1>
+          <h1 class="hero-liner te" lang="te">అందరికీ స్వాగతం! మన సంస్కృతి – మన గర్వం – మన PATA</h1>
           <div class="hero-ctas">
-            <a class="btn btn-primary" href="#membership">Become a Member</a>
+            <a class="btn btn-primary" href="#sponsorship">Become a Sponsor</a>
             <a class="btn btn-ghost" href="#events">See Upcoming Events</a>
           </div>
         </div>
@@ -507,13 +479,13 @@
               <img src="images/photo-004.jpg" alt="Traditional Ugadi offering with marigolds, mango leaves, coconut, and pachadi" />
               <div class="event-body">
                 <div class="event-meta">
-                  <span class="event-date">Next edition · March 2027</span>
-                  <span class="event-venue">SV Temple, Penn Hills (2026 venue)</span>
+                  <span class="event-date">March</span>
+                  <span class="event-venue">SV Temple, Penn Hills</span>
                 </div>
                 <h3>Ugadi Celebrations <span class="te" lang="te">ఉగాది</span></h3>
-                <p>Our flagship event: Panchanga Sravanam, Ugadi pachadi, cultural programs by Pittsburgh&rsquo;s Telugu talent, and a traditional festive meal. The March 2026 edition drew families from across the region to SV Temple; the next celebration is planned for March 2027, with the date announced on Facebook.</p>
+                <p>Our flagship event: Panchanga Sravanam, Ugadi pachadi, cultural programs by Pittsburgh&rsquo;s Telugu talent, and a traditional festive meal. The March 2026 edition drew families from across the region to SV Temple; the next celebration returns in March 2027.</p>
                 <div class="event-foot">
-                  <a class="btn btn-maroon" href="https://www.facebook.com/pata.pittsburgh" target="_blank" rel="noopener">Event details on Facebook</a>
+                  <a class="btn btn-outline" href="https://www.facebook.com/pata.pittsburgh" target="_blank" rel="noopener">Follow for the announcement</a>
                 </div>
               </div>
             </article>
@@ -573,15 +545,14 @@
 
       
       <!-- SPONSORSHIP & MEMBERSHIP (combined per Dec 11 feedback) -->
-      <section id="membership">
+      <section id="sponsorship">
         <div class="wrap">
           <div class="sec-head">
-            <p class="te-accent te" lang="te">ప్రాయోజకత్వం · సభ్యత్వం</p>
-            <h2>Sponsorship &amp; Membership</h2>
-            <p>Local businesses are the backbone of every PATA celebration, and membership is open to anyone interested in Telugu culture or literature. Pick a sponsorship level below, or join as a member — either way you keep PATA running. Membership rates are a draft template; PATA to confirm its own dues.</p>
+            <p class="te-accent te" lang="te">ప్రాయోజకత్వం</p>
+            <h2>Sponsorship</h2>
+            <p>Local businesses are the backbone of every PATA celebration. Pick a sponsorship level below and keep PATA running — your business in front of Pittsburgh&rsquo;s Telugu community, all year.</p>
           </div>
 
-          <h3 style="font-size:1.8rem;margin-bottom:1.2rem;">Sponsorship</h3>
           <div class="member-grid">
             <div class="plan">
               <h3>Website — Homepage</h3>
@@ -620,55 +591,6 @@
           </div>
           <p style="color:var(--ink-soft);margin:1.2rem 0 0;">Realtors, restaurants, jewelers, tutors, and service businesses across the Pittsburgh area are a natural fit. Talk to our treasurer about the tier that matches your goals: <a href="mailto:Pittsburgh.Telugu@gmail.com?subject=PATA%20sponsorship%20inquiry">Pittsburgh.Telugu@gmail.com</a>.</p>
 
-          <h3 style="font-size:1.8rem;margin:3rem 0 1.2rem;">Membership</h3>
-          <div class="member-grid">
-            <div class="plan">
-              <h3>Family — Annual</h3>
-              <p class="price">$35</p>
-              <p class="per">per family, per year</p>
-              <ul>
-                <li>Member pricing at events for the whole family</li>
-                <li>Priority registration for cultural programs</li>
-                <li>Voting rights at the annual general body meeting</li>
-                <li>PATA newsletter and community directory listing</li>
-              </ul>
-              <button class="btn btn-outline" type="button" data-plan="Family — Annual ($35/year)">Choose Annual</button>
-            </div>
-            <div class="plan featured">
-              <span class="tag">Best value</span>
-              <h3>Family — Lifetime</h3>
-              <p class="price">$100</p>
-              <p class="per">one-time, per family</p>
-              <ul>
-                <li>Everything in Annual, for life</li>
-                <li>No renewals to track, ever</li>
-                <li>Recognition in the Deepavali souvenir</li>
-                <li>The strongest way to back PATA&rsquo;s long-term home in Pittsburgh</li>
-              </ul>
-              <button class="btn btn-maroon" type="button" data-plan="Family — Lifetime ($100 one-time)">Choose Lifetime</button>
-            </div>
-            <form class="join" id="joinForm">
-              <h3>Join PATA Newsletter</h3>
-              <p>Tell us who you are and which plan you&rsquo;d like — we&rsquo;ll add you to the PATA newsletter and send membership details. This opens a pre-addressed email; no payment is taken on this page.</p>
-              <div class="field">
-                <label for="fName">Full name</label>
-                <input id="fName" name="name" type="text" autocomplete="name" required />
-              </div>
-              <div class="field">
-                <label for="fEmail">Email</label>
-                <input id="fEmail" name="email" type="email" autocomplete="email" required />
-              </div>
-              <div class="field">
-                <label for="fPlan">Membership plan</label>
-                <select id="fPlan" name="plan">
-                  <option>Family — Annual ($35/year)</option>
-                  <option>Family — Lifetime ($100 one-time)</option>
-                </select>
-              </div>
-              <button class="btn btn-primary" type="submit" style="width:100%">Send request</button>
-              <p class="form-note">Prefer paper? Membership forms are available at the welcome desk at every PATA event.</p>
-            </form>
-          </div>
         </div>
       </section>
 
@@ -746,7 +668,7 @@
             <ul>
               <li><a href="#about">About PATA</a></li>
               <li><a href="#events">Events</a></li>
-              <li><a href="#membership">Sponsorship &amp; Membership</a></li>
+              <li><a href="#sponsorship">Sponsorship</a></li>
               <li><a href="gallery.html">Gallery</a></li>
               <li><a href="places.html">Places to Visit</a></li>
               <li><a href="contact.html">Contact</a></li>
@@ -765,8 +687,8 @@
           </div>
         </div>
         <div class="foot-base">
-          <span>© <span id="year">2026</span> Pittsburgh Area Telugu Association (PATA). Demo website — structure modeled on pghtamils.org.</span>
-          <span>Gallery photos are PATA&rsquo;s own, from event albums shared by the community; a few event-card images are illustrative.</span>
+          <span>© <span id="year">2026</span> Pittsburgh Area Telugu Association (PATA).</span>
+          <span>Gallery photos are PATA&rsquo;s own, from event albums shared by the community.</span>
         </div>
       </div>
     </footer>
@@ -778,21 +700,11 @@
             var root = document.getElementById('heroCarousel');
             if (!root) return;
             var slides = Array.prototype.slice.call(root.querySelectorAll('.hero-slide'));
-            var dotsBox = root.querySelector('.hero-dots');
             var i = 0, timer = null;
-            slides.forEach(function (_, n) {
-              var d = document.createElement('button');
-              d.type = 'button';
-              d.setAttribute('aria-label', 'Slide ' + (n + 1));
-              if (n === 0) d.className = 'active';
-              d.addEventListener('click', function () { go(n); restart(); });
-              dotsBox.appendChild(d);
-            });
-            var dots = Array.prototype.slice.call(dotsBox.children);
             function go(n) {
-              slides[i].classList.remove('active'); dots[i].classList.remove('active');
+              slides[i].classList.remove('active');
               i = (n + slides.length) % slides.length;
-              slides[i].classList.add('active'); dots[i].classList.add('active');
+              slides[i].classList.add('active');
             }
             function restart() {
               clearInterval(timer);
@@ -829,25 +741,6 @@
             nav.classList.remove('open');
             toggle.setAttribute('aria-expanded', 'false');
           }
-        });
-
-        // Membership: plan buttons pre-fill the form; form opens a pre-addressed email
-        var planSelect = document.getElementById('fPlan');
-        document.querySelectorAll('[data-plan]').forEach(function (btn) {
-          btn.addEventListener('click', function () {
-            planSelect.value = btn.getAttribute('data-plan');
-            document.getElementById('joinForm').scrollIntoView({ behavior: 'smooth', block: 'center' });
-            document.getElementById('fName').focus({ preventScroll: true });
-          });
-        });
-        document.getElementById('joinForm').addEventListener('submit', function (e) {
-          e.preventDefault();
-          var name = document.getElementById('fName').value.trim();
-          var email = document.getElementById('fEmail').value.trim();
-          var body = 'Name: ' + name + '\nEmail: ' + email + '\nPlan: ' + planSelect.value + '\n\nPlease add me to the PATA newsletter and send me the membership form and payment details.';
-          window.location.href = 'mailto:Pittsburgh.Telugu@gmail.com?subject=' +
-            encodeURIComponent('PATA newsletter & membership — ' + planSelect.value) +
-            '&body=' + encodeURIComponent(body);
         });
 
         document.getElementById('year').textContent = new Date().getFullYear();
